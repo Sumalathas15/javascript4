@@ -409,3 +409,243 @@
 // attendance.toLowerCase() === "present"
 //     ? console.log("Attendance: Present")
 //     : console.log("Attendance: Absent");
+
+
+//Day 4
+
+// Task 1: Employee Management System
+
+// let employees = [
+//     {
+//         name: "Naveen",
+//         id: 101,
+//         salary: 30000
+//     },
+//     {
+//         name: "John",
+//         id: 102,
+//         salary: 60000
+//     }
+// ];
+
+// for(let emp of employees){
+//     console.log("Name:", emp.name);
+//     console.log("ID:", emp.id);
+//     console.log("Salary:", emp.salary);
+
+//     if(emp.salary > 30000){
+//         console.log("Employee Eligible For Bonus");
+//     }else{
+//         console.log("Employee Not Eligible For Bonus");
+//     }
+// }
+
+
+// // Task 2: Student Result Portal
+
+// let m1 = 95;
+// let m2 = 88;
+// let m3 = 90;
+
+// let total = m1 + m2 + m3;
+// let percentage = total / 3;
+
+// console.log("Total:", total);
+// console.log("Percentage:", percentage);
+
+// if(percentage >= 90){
+//     console.log("Grade A+");
+// }
+// else if(percentage >= 80){
+//     console.log("Grade A");
+// }
+// else if(percentage >= 70){
+//     console.log("Grade B");
+// }
+// else if(percentage >= 60){
+//     console.log("Grade C");
+// }
+// else{
+//     console.log("Fail");
+// }
+
+
+// // Task 3: E-Commerce Cart
+
+// let products = [
+//     {name:"Laptop", price:50000},
+//     {name:"Mouse", price:1000},
+//     {name:"Keyboard", price:2000}
+// ];
+
+// function calculateBill(){
+//     let totalBill = 0;
+
+//     for(let product of products){
+//         totalBill += product.price;
+//     }
+
+//     console.log("Total Bill:", totalBill);
+
+//     if(totalBill > 5000){
+//         let discount = totalBill * 0.10;
+//         let finalBill = totalBill - discount;
+
+//         console.log("Discount:", discount);
+//         console.log("Final Bill:", finalBill);
+//     }
+// }
+
+// calculateBill();
+
+
+// // Task 4: Login Authentication
+
+// let username = "admin";
+// let password = "12345";
+
+// let loginResult =
+// (username === "admin" && password === "12345")
+// ? "Login Success"
+// : "Invalid Credentials";
+
+// console.log(loginResult);
+
+
+// // Task 5: Traffic Signal System
+
+// let signal = "Green";
+
+// switch(signal){
+//     case "Red":
+//         console.log("Stop");
+//         break;
+
+//     case "Yellow":
+//         console.log("Ready");
+//         break;
+
+//     case "Green":
+//         console.log("Go");
+//         break;
+
+//     default:
+//         console.log("Invalid Signal");
+// }
+
+
+// // Task 6: ATM Withdrawal System
+
+// let balance = 10000;
+// let withdrawAmount = 3000;
+
+// if(withdrawAmount <= balance){
+//     balance -= withdrawAmount;
+//     console.log("Withdrawal Successful");
+//     console.log("Remaining Balance:", balance);
+// }
+// else{
+//     console.log("Insufficient Balance");
+// }
+
+
+// // Task 7: Online Food Order
+
+// function delivered(){
+//     console.log("Food Delivered");
+// }
+
+// function preparing(callback){
+//     console.log("Food Preparing");
+//     callback();
+// }
+
+// function orderPlaced(callback){
+//     console.log("Order Received");
+//     callback(delivered);
+// }
+
+// orderPlaced(preparing);
+
+
+// // Task 8: Cashback Generator
+
+// function* cashbackGenerator(){
+//     yield "10% Cashback";
+//     yield "20% Cashback";
+//     yield "50% Cashback";
+//     yield "Better Luck Next Time";
+// }
+
+// let offer = cashbackGenerator();
+
+// console.log(offer.next().value);
+// console.log(offer.next().value);
+// console.log(offer.next().value);
+// console.log(offer.next().value);
+
+
+// // Task 9: Hospital Patient Check
+
+// let age = 25;
+// let weight = 60;
+
+// if(age > 18){
+//     if(weight > 50){
+//         console.log("Eligible For Treatment");
+//     }
+//     else{
+//         console.log("Not Eligible");
+//     }
+// }
+// else{
+//     console.log("Not Eligible");
+// }
+
+
+// // Task 10: Mini Employee Portal
+
+// let employeeList = [
+//     {id:101,name:"Naveen",salary:30000},
+//     {id:102,name:"John",salary:60000}
+// ];
+
+// function addEmployee(id,name,salary){
+//     employeeList.push({id,name,salary});
+// }
+
+// function viewEmployees(){
+//     for(let emp of employeeList){
+//         console.log(emp);
+//     }
+// }
+
+// function calculateBonus(){
+//     for(let emp of employeeList){
+//         if(emp.salary > 30000){
+//             console.log(emp.name + " Eligible For Bonus");
+//         }else{
+//             console.log(emp.name + " Not Eligible For Bonus");
+//         }
+//     }
+// }
+
+// function searchEmployee(id){
+//     let emp = employeeList.find(e => e.id === id);
+//     console.log(emp);
+// }
+
+// function deleteEmployee(id){
+//     employeeList = employeeList.filter(e => e.id !== id);
+// }
+
+// function totalEmployees(){
+//     console.log("Total Employees:", employeeList.length);
+// }
+
+// addEmployee(103,"Rahul",45000);
+// viewEmployees();
+// calculateBonus();
+// searchEmployee(102);
+// deleteEmployee(101);
+// totalEmployees();
